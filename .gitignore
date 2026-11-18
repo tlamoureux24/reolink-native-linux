@@ -11,3 +11,6 @@ AppDir/
 *.flatpak
 build-flatpak/
 .flatpak-builder/
+
+# Serena (outil MCP local)
+.serena/
